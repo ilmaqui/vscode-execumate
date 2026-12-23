@@ -6,7 +6,7 @@
   </p>
 </div>
 
-![Version 0.4.2](https://img.shields.io/badge/version-0.4.2-blue
+![Version 0.4.4](https://img.shields.io/badge/version-0.4.4-blue
 )
 
 ## Instalation
@@ -29,6 +29,10 @@ Global commands are maintained between projects, while workspace commands are sh
 ![Execumate demonstration gif](https://raw.githubusercontent.com/ilmaqui/vscode-execumate/master/media/execumate.gif)
 
 ## Release Notes
+
+### 0.4.4
+
+- Security updates for the development dependencies
 
 ### 0.4.2
 
